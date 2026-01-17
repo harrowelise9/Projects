@@ -1,0 +1,29 @@
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: #faedac;
+  font-size: 100px;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 650px;
+  
+}
+body {
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f7e897
+}
+#winner {
+  position: absolute;
+  top: 44%;
+  left: 48.5%;
+  transform: translate(-50%, -50%);
+  font-size: 70px;
+}
+button:disabled {
+  color: black;
+}

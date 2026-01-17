@@ -1,0 +1,26 @@
+body
+{background-image: url("bg2.jpeg");
+display: flex;
+justify-content: space-around;
+} Reward-Menu {
+  overflow-y:scroll ;
+  height: 400px;
+}
+
+.rewards {
+  display: flex;
+  background-color: #95a3ac;
+  margin: 3.5px;
+}
+.rewards h3 {
+  font-size:30px
+}
+.Reward-Menu {
+  height: 45vh;
+  width: 20%;
+  overflow-y:auto ;
+}
+.cookie {
+  height: 360px;
+  width: auto;
+}

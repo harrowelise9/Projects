@@ -1,0 +1,50 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Delius+Swash+Caps&display=swap');
+html {
+  font-family: "Delius Swash Caps", cursive;
+  font-weight: 400;
+  font-style: normal;
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color:#82e0a5;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+p {
+  font-size:2rem 
+}
+h1 {
+  font-size:3rem
+}
+button {
+  font-size:2rem;
+  padding:10px 15px;
+  background-color:#fca2da;
+  margin:10px
+}
+#Quizpage {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  margin:10px
+}
+
+img {
+  width: 500px;
+  height: auto;
+}
+
+#resultpage {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  margin:10px
+}
+
+#resultText {
+  text-align: center;
+}
