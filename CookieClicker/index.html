@@ -1,26 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title> 
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div> <img class="cookie" id="cookie1" src="cookie.webp">   <h1>Cookies:</h1><h1 id="number">0</h1></div>
- <div class="Reward-Menu"> Rewards 
- <div class="rewards"><h3>Cursor</h3><br/> <h5>Increase click power by 1</h5> <button>+</button><h3>15 Cookies</h3></div>
-    <div class="rewards"><h3>Grandma</h3> <h5>Increase 1 cookie per 10secs</h5> <button>+</button><h3>100 Cookies</h3></div>
-    <div class="rewards"><h3>Farm</h3> <h5>Increase 10 cookie per 1 sec</h5> <button>+</button><h3>2000 Cookies</h3></div>
-    <div class="rewards"><h3>Mine</h3><h5>Increase 100 cookies per 1 sec</h5> <button>+</button><h3>5000 Cookies</h3></div>
-    <div class="rewards"><h3>Silver Cursor</h3> <h5>Increase click power by 10,000</h5> <button>+</button><h3>10,000 Cookies</h3></div>
-    <div class="rewards"><h3>Factory</h3> <button>+</button><h3>50,000 Cookies</h3></div>
-    <div class="rewards"><h3>Bank</h3> <button>+</button><h3>200,000 Cookies</h3></div>
-    <div class="rewards"><h3>Temple</h3> <button>+</button><h3>500,000 Cookies</h3></div>
-    <div class="rewards"><h3>Gold Cursor</h3> <button>+</button><h3>1,000,000 Cookies</h3></div>
-    <div class="rewards"><h3>Wizard Tower</h3> <button>+</button><h3>2,000,000 Cookies</h3></div>
- </div>
- <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div>
+      <img class="cookie" id="cookie1" src="cookie.webp" />
+      <h1 class="cookienum">Cookies:</h1>
+      <h1 id="number" class="cookienum">0</h1>
+    </div>
+    <div class="Reward-Menu">
+      Rewards
+      <div class="rewards">
+        <h3>Cursor</h3>
+        <br />
+        <h5>Increase click power by 1</h5>
+        <button data-type="power" data-value="1" data-price="25">+</button>
+        <h3>25 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Grandma</h3>
+        <h5>Increase 1 cookie per 10secs</h5>
+        <button data-type="cps" data-value="1" data-price="100">+</button>
+        <h3>100 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Farm</h3>
+        <h5>Increase 10 cookie per 1 sec</h5>
+        <button data-type="cps" data-value="10" data-price="2000">+</button>
+        <h3>2000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Mine</h3>
+        <h5>Increase 100 cookies per 1 sec</h5>
+        <button data-type="cps" data-value="100" data-price="5000">+</button>
+        <h3>5000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Silver Cursor</h3>
+        <h5>Increase click power by 10,000</h5>
+        <button data-type="power" data-value="10000" data-price="10000">+</button>
+        <h3>10,000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Factory</h3>
+        <h5>Increase cookie per second by 15000</h5>
+        <button data-type="cps" data-value="15000" data-price="50000">+</button>
+        <h3>50,000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Bank</h3>
+        <button>+</button>
+        <h3>200,000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Temple</h3>
+        <h5>Increase cookie per second by 50,000</h5>
+        <button>+</button>
+        <h3>500,000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Gold Cursor</h3>
+        <h5>Increase click power by 250000</h5>
+        <button>+</button>
+        <h3>1,000,000 Cookies</h3>
+      </div>
+      <div class="rewards">
+        <h3>Wizard Tower</h3>
+        <button>+</button>
+        <h3>2,000,000 Cookies</h3>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
